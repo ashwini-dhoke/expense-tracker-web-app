@@ -1,0 +1,186 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+nav {
+    margin: 3px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+}
+.box{
+    display: flex;
+    font-weight: bold;
+    gap:5px;
+}
+
+.button {
+    display: flex;
+    align-items: center;
+    gap:30px;
+    
+}
+.button button{
+    background-color: rgb(213, 207, 227);
+    border-radius: 10px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    color: black;
+    gap: 30px;
+    padding: 0 13px;
+
+
+}
+
+.tbalance,
+.tincome,
+.texpenses,
+.transactions {
+    background-color: rgb(221, 217, 217);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    margin: 25px 13px;
+
+}
+
+.left {
+    display: grid;
+    gap: 20px;
+}
+
+.flex{
+    display: flex;
+    gap: 4px;
+    font-weight: bold;
+}
+.addtransactions ,
+.spendings {
+    background-color: rgb(221, 217, 217);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.con1 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 8px 3px;
+}
+
+.con1 label {
+    display: block;
+    font-size:16px;
+}
+
+.con1 input,
+.con1 select,
+.con1 button {
+    width: 80%;
+    padding: 10px;
+}
+
+.add button {
+    background-color:rgb(58 19 165);
+    color: white;
+}
+
+#addbtn {
+    margin: 18px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    width: 100px;
+}
+
+.type{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+#balance{
+    font-weight: bold;
+    font-size: 22px;
+    color:blue;
+}
+#income{
+    font-weight: bold;
+    font-size: 22px;
+    color: green;
+}
+#expenses{
+    font-weight: bold;
+    font-size: 22px;
+    color: red;
+}
+#count{
+    font-weight: bold;
+    font-size: 22px;
+}
+.chartbox{
+    width:200px;
+    margin:0 auto;
+
+}
+.right {
+    margin: 3px 13px;
+    padding: 3px 13px;
+}
+
+.translist{
+    font-weight: bold;
+}
+.list{
+    display:flex;
+    gap:5px;
+}
+.con2 {
+    margin: 8px 3px;
+    display: flex;
+    gap: 10px;
+    }
+
+.con2 select{
+    width: 80%;
+    padding:10px;
+}
+#transactionList{
+    border-radius: 10px;
+    padding: 20px;
+    margin:20px 0;
+}
+
+.item{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(221, 217, 217) ;
+    border-radius: 10px;
+    padding: 12px;
+    margin-bottom: 10px;
+}
+
+.right-side{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.chartbox{
+    width: 280px;
+    height: 280px;
+}
